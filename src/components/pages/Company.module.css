@@ -1,0 +1,55 @@
+.company_container {
+  width: 100%;
+  min-height: 80vh;
+  padding: 2em;
+  background-color: #f0f0f0;
+  text-align: center;
+}
+
+.company_container h1 {
+  font-size: 2.5em;
+  margin-bottom: 0.5em;
+  color: #222;
+}
+
+.company_container p {
+  font-size: 1.2em;
+  margin-bottom: 1.5em;
+  color: #555;
+}
+
+.company_container span {
+  color: #ffbb33;
+  font-weight: bold;
+}
+
+.info_section {
+  margin: 2em 0;
+}
+
+.info_section h2 {
+  font-size: 1.8em;
+  margin-bottom: 0.5em;
+  color: #333;
+}
+
+.info_section p {
+  font-size: 1.1em;
+  color: #666;
+}
+
+.info_section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info_section li {
+  font-size: 1.1em;
+  margin: 0.3em 0;
+  color: #444;
+}
+
+.company_image {
+  margin-top: 2em;
+  max-width: 900px;
+}

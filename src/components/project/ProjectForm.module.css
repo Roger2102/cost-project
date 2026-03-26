@@ -1,0 +1,14 @@
+.form {
+    width: 100%;
+    margin: 2em 0;
+}
+
+.error {
+  color: #d9534f;          /* vermelho padrão */
+  background-color: #f9d6d5; /* fundo suave para destacar */
+  border: 1px solid #d9534f;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}

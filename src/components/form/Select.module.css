@@ -1,0 +1,17 @@
+.form_control {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+} 
+
+.form_control label {
+    font-weight: bold;
+    margin-bottom: .6rem;
+}
+
+.form_control select {
+    padding: 0.7rem;
+    border: none;
+    border-radius: 0;
+}
+
