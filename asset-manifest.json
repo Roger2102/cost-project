@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/cost-project/static/css/main.9bf2f535.css",
+    "main.js": "/cost-project/static/js/main.0d945a1e.js",
+    "static/media/office.png": "/cost-project/static/media/office.6c27301e9cc724653acf.png",
+    "static/media/savings.svg": "/cost-project/static/media/savings.25a5174d3c0ce57522d68f3ba58b7407.svg",
+    "static/media/contact.svg": "/cost-project/static/media/contact.039baf054cfa71ec2934014ee7fbf000.svg",
+    "index.html": "/cost-project/index.html",
+    "static/media/loading.svg": "/cost-project/static/media/loading.5ff8599871e56a8a672f0861a01ef3bc.svg",
+    "main.9bf2f535.css.map": "/cost-project/static/css/main.9bf2f535.css.map",
+    "main.0d945a1e.js.map": "/cost-project/static/js/main.0d945a1e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9bf2f535.css",
+    "static/js/main.0d945a1e.js"
+  ]
+}
